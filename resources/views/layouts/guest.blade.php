@@ -26,22 +26,28 @@
         .mt-6 { margin-top: 1.5rem; }
 
         /* Primary button */
-        button[type="submit"] { width: auto; float: right; padding: 0.7rem 2rem; border-radius: 0.75rem; font-weight: 600; font-size: 0.875rem; font-family: 'Sora', sans-serif; color: #fff; border: none; cursor: pointer; background: linear-gradient(135deg, #1d4ed8, #3b82f6); box-shadow: 0 2px 8px rgba(29,78,216,0.25); transition: opacity 0.15s; margin-top: 1.5rem; }
+        button[type="submit"] { display:block; width:100%; padding: 0.75rem 1.25rem; border-radius: 0.75rem; font-weight: 600; font-size: 0.875rem; font-family: 'Sora', sans-serif; color: #fff; border: none; cursor: pointer; background: linear-gradient(135deg, #1d4ed8, #3b82f6); box-shadow: 0 2px 8px rgba(29,78,216,0.25); transition: opacity 0.15s; margin-top: 1.5rem; text-align:center; }
         button[type="submit"]:hover { opacity: 0.9; }
 
         /* Links */
         a { color: #3b82f6; text-decoration: none; font-size: 0.875rem; }
         a:hover { text-decoration: underline; }
 
-        /* Checkbox */
+        /* Forgot password + flex row */
         .flex { display: flex; align-items: center; gap: 0.5rem; }
-        .justify-end { justify-content: flex-end; }
+        .justify-end { display: block; text-align: center; margin-top: 1rem; }
         .items-center { align-items: center; }
+
+        /* Checkbox */
         input[type="checkbox"] { width: 1rem; height: 1rem; accent-color: #3b82f6; }
 
         /* Errors */
         .text-red-600, [class*="text-red"] { color: #dc2626; font-size: 0.8rem; margin-top: 0.25rem; display: block; }
         .text-green-600 { color: #16a34a; font-size: 0.8rem; margin-bottom: 1rem; display: block; }
+
+        /* Register / forgot links at bottom */
+        .auth-bottom { text-align: center; margin-top: 1.25rem; font-size: 0.875rem; color: #64748b; }
+        .auth-bottom a { color: #3b82f6; font-weight: 500; }
     </style>
 </head>
 <body>
